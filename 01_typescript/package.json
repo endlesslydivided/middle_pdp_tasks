@@ -1,0 +1,25 @@
+{
+  "name": "typescript-pdp-tasks",
+  "version": "1.0.0",
+  "main": "ambient-declarations-example.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/demo.js",
+    "dev": "ts-node src/demo.ts",
+    "demo": "ts-node src/demo.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "typescript",
+    "ambient-declarations",
+    "pdp",
+    "learning"
+  ],
+  "author": "Ковалев Александр",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}

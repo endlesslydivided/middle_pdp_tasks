@@ -1,0 +1,28 @@
+{
+  "name": "parallel-programming-pdp-tasks",
+  "version": "1.0.0",
+  "description": "Parallel Programming tasks for Personal Development Plan",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "worker-threads": "node worker-threads/worker-threads-demo.js",
+    "child-processes": "node child-processes/child-processes-demo.js",
+    "cluster": "node cluster/cluster-demo.js",
+    "all": "npm run worker-threads && npm run child-processes && npm run cluster"
+  },
+  "keywords": [
+    "parallel-programming",
+    "worker-threads",
+    "child-processes",
+    "cluster",
+    "pdp",
+    "learning"
+  ],
+  "author": "Ковалев Александр",
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^24.6.2",
+    "express": "^4.18.0"
+  }
+}
